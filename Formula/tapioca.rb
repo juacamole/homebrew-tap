@@ -3,28 +3,28 @@
 class Tapioca < Formula
   desc "Agentic coding TUI for local and hosted LLMs"
   homepage "https://github.com/juacamole/tapioca"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/juacamole/tapioca/releases/download/v1.0.0/tapioca-v1.0.0-darwin-arm64.tar.gz"
-      sha256 "0ab79af367f7ab7653dacf766c7a4838c44edc54cfe40e450fbc8f7476ea829e"
+      url "https://github.com/juacamole/tapioca/releases/download/v1.1.0/tapioca-v1.1.0-darwin-arm64.tar.gz"
+      sha256 "15680ff6ae99de3f0b5382f75e8773483046b3be0219cb64bb876abd45a3b1ce"
     end
     on_intel do
-      url "https://github.com/juacamole/tapioca/releases/download/v1.0.0/tapioca-v1.0.0-darwin-amd64.tar.gz"
-      sha256 "ffbe2b81ed42a3c3f4f4dfa777587e0a8a6c3e1abc74fce2a4cac00b93f73d53"
+      url "https://github.com/juacamole/tapioca/releases/download/v1.1.0/tapioca-v1.1.0-darwin-amd64.tar.gz"
+      sha256 "78395ddfed4709387f8ddd6c0b0821426a46deb75b445448723be970490ace57"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/juacamole/tapioca/releases/download/v1.0.0/tapioca-v1.0.0-linux-arm64.tar.gz"
-      sha256 "31c8c4cefe674760ce89e2c204991b150522ec963ca831a249e14d576d40b45f"
+      url "https://github.com/juacamole/tapioca/releases/download/v1.1.0/tapioca-v1.1.0-linux-arm64.tar.gz"
+      sha256 "01a43af38f8b24c78c8cbfa740407516358fb61de9d1a7dd98f11e87e98818f7"
     end
     on_intel do
-      url "https://github.com/juacamole/tapioca/releases/download/v1.0.0/tapioca-v1.0.0-linux-amd64.tar.gz"
-      sha256 "fd153d7e731336b21aab7d9622cbb4e445661e92584fe814e41b8253448d904c"
+      url "https://github.com/juacamole/tapioca/releases/download/v1.1.0/tapioca-v1.1.0-linux-amd64.tar.gz"
+      sha256 "8429050660935d1234a385c684859215b90f0848ba6f12725ec041df2035417e"
     end
   end
 
